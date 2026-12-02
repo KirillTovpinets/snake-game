@@ -1,14 +1,20 @@
 
-> snake-game@0.1.0 build E:\github\resume\packages\snake-game
+> snake-game@0.1.0 build /home/kiryl-toupinets/Documents/projects/resume/packages/snake-game
 > react-scripts build
 
 Creating an optimized production build...
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+Browserslist: browsers data (caniuse-lite) is 7 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
 Compiled successfully.
 
 File sizes after gzip:
 
-  58.73 kB  build\static\js\main.e6229197.js
-  421 B     build\static\css\main.f9eff8f0.css
+  59.02 kB  build/static/js/main.a392d9f6.js
+  420 B     build/static/css/main.f9eff8f0.css
 
 The project was built assuming it is hosted at /snake-game/.
 You can control this with the homepage field in your package.json.
